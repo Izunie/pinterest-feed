@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:media="http://search.yahoo.com/mrss/">
+
+  <channel>
+    <title>Klorofyllverket – Pinterest</title>
+    <link>https://klorofyllverket.se</link>
+    <description>Automatiskt produktflöde för Pinterest</description>
+    <language>sv-SE</language>
+
+    <item>
+      <title>Philodendron 'Prince Of Orange' 6 cm</title>
+      <link>https://klorofyllverket.se/grona-vaxter/vaxtart/philodendron/philodendron-prince-of-orange-6cm</link>
+      <description>
+        Philodendron 'Prince of Orange' i 6 cm kruka.
+        Färgstark och lättskött krukväxt med orangefärgade nya blad.
+      </description>
+
+      <enclosure
+        url="https://cdn.quickbutik.com/images/25602t/products/67d47d246af02.jpeg"
+        type="image/jpeg" />
+
+      <media:content
+        url="https://cdn.quickbutik.com/images/25602t/products/67d47d2463179.jpeg"
+        medium="image" />
+
+      <guid isPermaLink="false">klorofyllverket-10</guid>
+      <pubDate>Mon, 03 Mar 2025 10:00:00 +0100</pubDate>
+    </item>
+
+  </channel>
+</rss>
